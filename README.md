@@ -1,11 +1,26 @@
-# Ruslan Mykytyn
+Ruslan Mykytyn
 
-**Python automation for small business.** I turn repetitive Excel, browser and Telegram work into small tools that run without paid dependencies.
+Python automation for small business. I turn repetitive Excel, browser and Telegram work into small tools that run without paid dependencies.
 
-- **5 tools · 40 tests · zero third-party packages**
-- Portfolio: [rmikitin2015-dev.github.io/python-automation-demos](https://rmikitin2015-dev.github.io/python-automation-demos/)
-- Code: [python-automation-demos](https://github.com/rmikitin2015-dev/python-automation-demos)
-- Contact: [r.mikitin2015@gmail.com](mailto:r.mikitin2015@gmail.com)
+5 tools · 40 tests · zero third-party packages
+Case study: Long Tail Radar — 451 Solana tokens scored, 315 risk-flagged, HTML dashboard + CSV/JSON export
+Portfolio: rmikitin2015-dev.github.io/python-automation-demos
+Code: python-automation-demos
+Contact: r.mikitin2015@gmail.com
+
+## Hire me
+
+Fixed-price packages on Fiverr, delivery in 3–7 days:
+
+| Package | Price | What you get |
+|---|---|---|
+| Basic | €24 | One focused script: scraper, parser or CSV/Excel report |
+| Standard | $60 | Scraper or Telegram bot + scheduling, logging and a README |
+| Premium | $120 | Full pipeline: collection, storage, alerts and an HTML dashboard |
+
+Order: [fiverr.com/u_38c4531970ad — Python scraper, Telegram bot or automated report](https://www.fiverr.com/u_38c4531970ad/build-a-python-scraper-telegram-bot-or-automated-report)
+
+Payment is held by Fiverr until you approve the delivery. Not sure about the scope? Send a message with one example of the data you have and one of the result you need — I answer with a plan, a fixed price and a delivery date.
 
 ## What I build
 
@@ -19,16 +34,16 @@
 
 ## Selected numbers
 
-- **30 → 6** — raw freelance orders reduced to relevant ones by filters
-- **31 transactions / 52 199 ₴ / 37 418,64 ₴** — reconciled in one report
-- **8 → 5** — companies left after deduplication
-- **40 tests** — offline, no network, green CI
+- 30 → 6 — raw freelance orders reduced to relevant ones by filters
+- 31 transactions / 52 199 ₴ / 37 418,64 ₴ — reconciled in one report
+- 8 → 5 — companies left after deduplication
+- 40 tests — offline, no network, green CI
 
 ## Stack
 
-Python 3.10+ · SQLite · Telegram Bot API · CSV/HTML reports · GitHub Actions
+Python 3.10+ · httpx · pandas · SQLite · Telegram Bot API · CSV/HTML reports · GitHub Actions
 
 ## Work with me
 
-Need a script, a Telegram bot or a report that does not break after a month?  
-Write to **r.mikitin2015@gmail.com** — I reply with a concrete plan, price and a demo on your data before payment.
+Need a script, a Telegram bot or a report that does not break after a month?
+Write to r.mikitin2015@gmail.com — I reply with a concrete plan, price and a demo on your data before payment. Prefer a fixed scope? [Order on Fiverr](https://www.fiverr.com/u_38c4531970ad/build-a-python-scraper-telegram-bot-or-automated-report) — payment is released only after you approve the delivery.
