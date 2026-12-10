@@ -49,3 +49,4 @@ Need a script, a Telegram bot or a report that does not break after a month?
 Write to r.mikitin2015@gmail.com — I reply with a concrete plan, price and a demo on your data before payment. Prefer a fixed scope? [Order on Fiverr](https://www.fiverr.com/u_38c4531970ad/build-a-python-scraper-telegram-bot-or-automated-report) — payment is released only after you approve the delivery.
 
 Solana (USDC) payouts: `HMZLyyt2GJqkExrtxXFoMDzGQXm1BZ69wCNMqnT3jo2D`
+Ethereum (EVM) payouts: `0x255ba7b8e1396de8d2f2c1e047dc861f682f58e1`
