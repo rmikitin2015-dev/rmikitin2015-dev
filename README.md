@@ -47,3 +47,5 @@ Python 3.10+ · httpx · pandas · SQLite · Telegram Bot API · CSV/HTML report
 
 Need a script, a Telegram bot or a report that does not break after a month?
 Write to r.mikitin2015@gmail.com — I reply with a concrete plan, price and a demo on your data before payment. Prefer a fixed scope? [Order on Fiverr](https://www.fiverr.com/u_38c4531970ad/build-a-python-scraper-telegram-bot-or-automated-report) — payment is released only after you approve the delivery.
+
+Solana (USDC) payouts: `HMZLyyt2GJqkExrtxXFoMDzGQXm1BZ69wCNMqnT3jo2D`
