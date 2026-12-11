@@ -50,3 +50,5 @@ Write to r.mikitin2015@gmail.com — I reply with a concrete plan, price and a d
 
 Solana (USDC) payouts: `HMZLyyt2GJqkExrtxXFoMDzGQXm1BZ69wCNMqnT3jo2D`
 Ethereum (EVM) payouts: `0x255ba7b8e1396de8d2f2c1e047dc861f682f58e1`
+
+MCP server for your API/database (FastMCP, Python): [fiverr.com/u_38c4531970ad — build an MCP server for your API, database or website data](https://www.fiverr.com/u_38c4531970ad/build-an-mcp-server-for-your-api-database-or-website-data) · Public demo: [long-tail-radar/mcp-demo](https://github.com/rmikitin2015-dev/long-tail-radar/tree/main/mcp-demo)
